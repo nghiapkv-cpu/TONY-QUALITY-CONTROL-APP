@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f3d3e">
+  <meta name="description" content="Tony QC — furniture quality control inspections: AQL sampling, checklists, defects with photos, measurements and PDF reports. EN / VI / ZH.">
+  <title>Tony QC — Furniture Quality Control</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <a href="#/dashboard" class="brand"><img src="icons/icon.svg" alt="" width="28" height="28"><span><b>Tony QC</b><small data-t="tagline"></small></span></a>
+    <select id="lang" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="vi">VI</option>
+      <option value="zh">中文</option>
+    </select>
+  </header>
+
+  <nav class="sidenav no-print" aria-label="Main">
+    <a href="#/dashboard" data-nav="dashboard"><i>▦</i><span data-t="dashboard"></span></a>
+    <a href="#/inspections" data-nav="inspections"><i>☑</i><span data-t="inspections"></span></a>
+    <a href="#/new" data-nav="new" class="nav-new"><i>＋</i><span data-t="newInspection"></span></a>
+    <a href="#/aql" data-nav="aql"><i>∑</i><span data-t="aqlCalc"></span></a>
+    <a href="#/more" data-nav="more"><i>☰</i><span data-t="more"></span></a>
+  </nav>
+
+  <main id="view" aria-live="polite"></main>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/aql.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
